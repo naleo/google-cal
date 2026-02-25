@@ -687,4 +687,4 @@ class WordleGame extends HTMLElement {
 }
 
 // Register the custom element
-customElements.define('wordle-game', WordleGame);
+customElements.define('wix-default-custom-element', WordleGame);
